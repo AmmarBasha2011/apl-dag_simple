@@ -1,0 +1,20 @@
+{
+  "name": "dag_simple",
+  "package": "dag-simple",
+  "version": "1.0.0",
+  "title": "مكتبة dag_simple — مكتبة dag_simple للغة APL للغة APL",
+  "description": "مكتبة dag_simple للغة APL. كلمات عربية للغة APL تلف حزمة dag_simple.",
+  "entry": "dag_simple_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dag-simple"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dag_simple"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dag_simple"
+}
